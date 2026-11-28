@@ -1,0 +1,52 @@
+{
+  "appName": "Pro Snooker Arena",
+  "shortName": "Pro Snooker Ar",
+  "packageId": "org.allworldleague.snookerpro",
+  "versionName": "1.0.0",
+  "versionCode": 100,
+  "startUrl": "https://allworldleague.org/games/snooker-pro?game=snooker-pro&source=youtube&live=1",
+  "allowedInternalHosts": [
+    "allworldleague.org",
+    "www.allworldleague.org"
+  ],
+  "externalDomains": [
+    "play.google.com",
+    "apps.apple.com",
+    "amazon.com",
+    "yandex.com",
+    "t.me",
+    "instagram.com",
+    "youtube.com",
+    "x.com"
+  ],
+  "orientation": "landscape",
+  "fullscreen": true,
+  "themeColor": "#059669",
+  "backgroundColor": "#0B131E",
+  "statusBarStyle": "dark",
+  "storeTarget": "play",
+  "splash": {
+    "durationMs": 1400,
+    "showProgress": true,
+    "tagline": "Loading table physics & match lobby"
+  },
+  "navigation": {
+    "confirmExitOnBack": true,
+    "exitConfirmTitle": "Leave Game?",
+    "exitConfirmMessage": "Are you sure you want to exit the application?",
+    "pullToRefresh": false
+  },
+  "adConfig": {
+    "enabled": true,
+    "provider": "admob",
+    "admobAppIdAndroid": "ca-app-pub-3940256099942544~3347511713",
+    "admobAppIdiOS": "ca-app-pub-3940256099942544~1458002511",
+    "admobBannerId": "ca-app-pub-3940256099942544/6300978111",
+    "admobInterstitialId": "ca-app-pub-3940256099942544/1033173712",
+    "yandexBlockId": "R-M-DEMO-320x50",
+    "showBannerOnLoad": true,
+    "bannerPosition": "bottom",
+    "interstitialCooldownSec": 90,
+    "testMode": true
+  }
+}
